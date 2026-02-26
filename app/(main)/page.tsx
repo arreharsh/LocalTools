@@ -5,7 +5,7 @@ import Testimonials from "@/components/Testimonials";
 import { ArrowRight, Sparkles, Check } from "lucide-react";
 import { motion } from "framer-motion";
 import { Footer } from "@/components/footer";
-import { Showcase } from "@/components/Showcase";
+
 import { PricingSection } from "@/components/PricingSection";
 import ShinyText from "@/components/ui/ShinyText";
 import BlurText from "@/components/BlurText";
@@ -190,7 +190,7 @@ export default function HomePage() {
       </div>
 
       {/* SHOWCASE */}
-      <Showcase />
+   
 
       {/*  VALUE SECTION  */}
       <section className="max-w-7xl mx-auto px-6 pt-12 pb-24 bg-gradient-to-br from-accent/5 to-transparent ">
