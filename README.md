@@ -2,8 +2,7 @@
 
 A privacy-focused multiple tool platform offering various utilities to make your daily tasks easier.
 
-**Live Website:** [https://localtools.app](https://localtools.app)  
-**Admin Panel:** [https://admin.localtools.app](https://admin.localtools.app)
+> **Status:** Not currently hosted — the live demo is offline for now. The code is here and can be run locally, see the Installation section below.
 
 ## 🌟 Overview
 
