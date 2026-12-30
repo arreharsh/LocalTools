@@ -2,12 +2,11 @@
 
 A privacy-focused multiple tool platform offering various utilities to make your daily tasks easier.
 
-**Live Website:** [https://localtools.app](https://localtools.app)  
-**Admin Panel:** [https://admin.localtools.app](https://admin.localtools.app)
+> **Status:** Not currently hosted — the live demo is offline for now. The code is here and can be run locally, see the Installation section below.
 
 ## 🌟 Overview
 
-LocalTools is a comprehensive web-based platform that provides multiple productivity tools while keeping user privacy at the forefront. Built with modern technologies, it offers a seamless experience for various daily tasks.
+LocalTools is a web-based platform that provides multiple productivity tools while keeping user privacy at the forefront. It is not currently hosted, so for now the project runs locally from this repo.
 
 ## ✨ Features
 
@@ -23,10 +22,6 @@ LocalTools is a comprehensive web-based platform that provides multiple producti
 - **Dashboard** - View basic analytics and system overview
 - **User Management** - Track and manage user accounts
 
-### Upcoming Features
-- 🤖 **Telegram Bot Integration** - Use tools directly through Telegram
-- 📡 **API Endpoints** - Programmatic access to all tools
-- 🔄 **Regular Tool Updates** - New tools added frequently
 
 ## 🚀 Tech Stack
 
@@ -35,8 +30,7 @@ LocalTools is a comprehensive web-based platform that provides multiple producti
 - **Authentication:** Supabase
 - **Database:** PostgreSQL (for subscription plans)
 - **Email Service:** Nodemailer (for notifications)
-- **Admin Panel:** Custom dashboard at [admin.localtools.app](https://admin.localtools.app)
-- **Deployment:** Live at [localtools.app](https://localtools.app)
+- **Deployment:** Previously hosted on Vercel; no live deployment at the moment
 
 ## 🔐 Privacy First
 
@@ -122,8 +116,6 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## 🌐 Links
 
-- **Website:** [https://localtools.app](https://localtools.app)
-- **Admin Panel:** [https://admin.localtools.app](https://admin.localtools.app)
 - **Repository:** [https://github.com/arreharsh/LocalTools](https://github.com/arreharsh/LocalTools)
 
 ---
