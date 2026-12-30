@@ -34,8 +34,7 @@ LocalTools is a comprehensive web-based platform that provides multiple producti
 - **Authentication:** Supabase
 - **Database:** PostgreSQL (for subscription plans)
 - **Email Service:** Nodemailer (for notifications)
-- **Admin Panel:** Custom dashboard at [admin.localtools.app](https://admin.localtools.app)
-- **Deployment:** Live at [localtools.app](https://localtools.app)
+- **Deployment:** Previously hosted on Vercel; no live deployment at the moment
 
 ## 🔐 Privacy First
 
@@ -121,8 +120,6 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## 🌐 Links
 
-- **Website:** [https://localtools.app](https://localtools.app)
-- **Admin Panel:** [https://admin.localtools.app](https://admin.localtools.app)
 - **Repository:** [https://github.com/arreharsh/LocalTools](https://github.com/arreharsh/LocalTools)
 
 ---
