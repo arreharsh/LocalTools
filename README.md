@@ -6,7 +6,7 @@ A privacy-focused multiple tool platform offering various utilities to make your
 
 ## 🌟 Overview
 
-LocalTools is a comprehensive web-based platform that provides multiple productivity tools while keeping user privacy at the forefront. Built with modern technologies, it offers a seamless experience for various daily tasks.
+LocalTools is a web-based platform that provides multiple productivity tools while keeping user privacy at the forefront. It is not currently hosted, so for now the project runs locally from this repo.
 
 ## ✨ Features
 
@@ -22,10 +22,6 @@ LocalTools is a comprehensive web-based platform that provides multiple producti
 - **Dashboard** - View basic analytics and system overview
 - **User Management** - Track and manage user accounts
 
-### Upcoming Features
-- 🤖 **Telegram Bot Integration** - Use tools directly through Telegram
-- 📡 **API Endpoints** - Programmatic access to all tools
-- 🔄 **Regular Tool Updates** - New tools added frequently
 
 ## 🚀 Tech Stack
 
