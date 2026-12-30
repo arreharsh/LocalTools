@@ -2,11 +2,11 @@
 
 A privacy-focused multiple tool platform offering various utilities to make your daily tasks easier.
 
-> **Status:** Not currently hosted — the live demo is offline for now. The code is here and can be run locally, see the Installation section below.
+**Live:** [https://toolzpro.vercel.app/](https://toolzpro.vercel.app/)
 
 ## 🌟 Overview
 
-LocalTools is a web-based platform that provides multiple productivity tools while keeping user privacy at the forefront. It is not currently hosted, so for now the project runs locally from this repo.
+LocalTools is a web-based platform that provides multiple productivity tools while keeping user privacy at the forefront.
 
 ## ✨ Features
 
@@ -30,7 +30,7 @@ LocalTools is a web-based platform that provides multiple productivity tools whi
 - **Authentication:** Supabase
 - **Database:** PostgreSQL (for subscription plans)
 - **Email Service:** Nodemailer (for notifications)
-- **Deployment:** Previously hosted on Vercel; no live deployment at the moment
+- **Deployment:** Vercel — [toolzpro.vercel.app](https://toolzpro.vercel.app/)
 
 ## 🔐 Privacy First
 
@@ -116,6 +116,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## 🌐 Links
 
+- **Live:** [https://toolzpro.vercel.app/](https://toolzpro.vercel.app/)
 - **Repository:** [https://github.com/arreharsh/LocalTools](https://github.com/arreharsh/LocalTools)
 
 ---
